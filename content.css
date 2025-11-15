@@ -1,0 +1,60 @@
+#watchYoutubeButton {
+    background-color: green;
+    font-family: Montserrat, Montserrat; 
+    font-size: 18px; 
+    font-weight: bold;
+    padding: 10px 20px; 
+    color: white; 
+    border: none; 
+    border-radius: 5px; 
+    cursor: pointer;
+}
+
+
+#watchYoutubeButton:hover {
+    background-color: darkgreen;
+}
+
+#titleCard {
+    color: red;
+}
+
+.blockquote {
+    max-width: 600px;
+    margin: 10px 0px;
+    padding: 25px;
+    background: #000000;
+    border: 1px solid #b0d2cb;
+    color: #0b4237;
+    box-sizing: border-box;
+}
+
+.blockquote__text {
+    font-style: italic;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.blockquote--bordered {
+    border-left: 10px solid #b0d2cb;
+    padding-left: 15px;
+}
+
+.blockquote--quoted::before {
+    content: "“";
+    font-size: 70px;
+    display: block;
+    line-height: 0.4em;
+    color: #b0d2cb;
+    
+}
+
+#depth {
+    color: #4CAF50; /* Green */
+    display: inline;
+}
+#noise {
+    color: #f44336; /* Red */
+    display: inline;
+}
